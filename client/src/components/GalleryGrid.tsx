@@ -1,18 +1,16 @@
 import { motion } from "framer-motion";
+import img1 from "@assets/bb7ea7b8-7b8b-402a-bd81-1f0a77df7adb_1770748400690.jpeg";
+import img2 from "@assets/62b9fc3d-7041-4bff-87d3-f8f80fa8ccec_1770748400690.jpeg";
+import img3 from "@assets/cad2399e-c85c-49db-9fcc-9f2fd745267c_1770748400690.jpeg";
+import img4 from "@assets/a5b63171-02fc-46cf-8f8e-2273ab7bf638_1770748400690.jpeg";
+import img5 from "@assets/5135f358-ff08-4f32-a941-a5569bc23190_1770748430108.jpeg";
 
 const images = [
-  // Elegant nail art close-up
-  "https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&q=80&w=800",
-  // Soft aesthetic beauty products
-  "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=800",
-  // Manicure process
-  "https://images.unsplash.com/photo-1519014816548-bf5fe059e98b?auto=format&fit=crop&q=80&w=800",
-  // Clean minimalistic salon vibe
-  "https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&q=80&w=800",
-  // Detail shot of hands/nails
-  "https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&q=80&w=800",
-  // Soft texture/floral
-  "https://images.unsplash.com/photo-1490750967868-58cb7506aed6?auto=format&fit=crop&q=80&w=800",
+  img1,
+  img2,
+  img3,
+  img4,
+  img5
 ];
 
 export function GalleryGrid() {
