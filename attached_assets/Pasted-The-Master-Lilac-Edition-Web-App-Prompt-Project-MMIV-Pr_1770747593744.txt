@@ -1,0 +1,44 @@
+The Master "Lilac Edition" Web App Prompt
+Project: MMIV Premium Beauty Services Web App
+1. Visual Aesthetic & Theme:
+• Theme: Clean Light Lilac.
+• Palette: Soft lavender, pale lilac, and crisp white. Use deep violet or charcoal for text for high readability.
+• Style: Minimalist, airy, and modern. High-end "aesthetic" vibes with rounded buttons and soft shadows.
+2. About Section:
+• Text: "MMIV Premium Beauty Services is a beauty brand rooted in a genuine love for the art that beauty is. We aim to give you neat, clean, and custom services tailored to your preference. Our focus is on quality and building a relationship and environment that allows you to freely and truly pay for what you want. At MMIV, our goal is to help our clients discover who they are through what we create—enhancing, refining, and celebrating individuality through beauty."
+3. The Services (Price Calculator Logic):
+• Acrylic: * Natural nails with art — R180
+• Plain extensions — R180
+• Extensions with art — R230
+• Gel Services (Includes Art):
+• Soft gel on natural — R180
+• Soft gel extension (Gel X) — R230
+• Polygel on natural — R180
+• Polygel extension — R230
+• Pedicures:
+• Acrylic Toes — R180
+• Gel-ish Toes — R150
+• Soak Off:
+• Complete removal — R60
+• Removal and soft gel overlay — R120
+• Buff and Shine:
+• Plain gel service — R120
+• Gel service with art — R150
+• Wig Services:
+• Glamour Spray installation — R120
+• BlingGirl Glue installation — R150
+• Wash + Treatment — R120
+• Wash + Treatment + Style — R150
+• Note: Add a small note at the bottom: "Makeup services for every occasion returning soon."
+4. Booking Policy Section:
+• Text: "All appointments must be booked in advance. A non-refundable deposit of 50% is required to secure your slot. Deposits must be paid within 24 hours of booking. Remaining balance is payable before or immediately after service."
+5. Gallery Section:
+• Requirement: A 3-column masonry grid titled "The Art of MMIV." Images should have a soft "fade-in" animation as you scroll.
+6. Contact & Socials:
+• Phone/WhatsApp: 065 993 6074
+• Email: masegob4business@gmail.com
+• Instagram: nailsbym_25
+7. Technical Workflow (WhatsApp Redirect):
+• Create a "Confirm Booking" button that calculates the total of all selected services.
+• Upon clicking, it must open a WhatsApp chat to 27659936074.
+• The automated message must be: "Hello MMIV! I'd like to book an appointment. My name is [Name], for the date [Date]. Services: [List of selected items]. Total: R[Total Price]."
